@@ -10,13 +10,13 @@ function Navbar() {
                 <img src={logo} className='w-20 h-15' alt="Logo" />
             </div>
             <ul className='flex gap-5 text-white'>
-                <li><Link>Home</Link></li>
-                <li><Link>About us</Link></li>
-                <li><Link>Menu</Link></li>
-                <li><Link>Gallery</Link></li>
-                <li><Link>My orders</Link></li>
-                <li><Link>Reseve table</Link></li>
-                <li><Link>Contact Us</Link></li>
+                <li><Link to='/'>Home</Link></li>
+                <li><Link to='/about'>About us</Link></li>
+                <li><Link to='/menu'>Menu</Link></li>
+                <li><Link to='/gallery'>Gallery</Link></li>
+                <li><Link to='/orders'>My orders</Link></li>
+                <li><Link to='/reserve'>Reseve table</Link></li>
+                <li><Link to='/contact'>Contact Us</Link></li>
             </ul>
         </nav>
     </main>
