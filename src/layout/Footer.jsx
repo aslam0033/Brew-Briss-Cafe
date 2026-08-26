@@ -21,7 +21,7 @@ function Footer() {
           <h1>Monday-Friday</h1>
           <h1>7am-9pm</h1>
           <h1>Saturday-Sunday</h1>
-          <h1>8am-10px</h1>
+          <h1>8am-10pm</h1>
         </div>
         <div>
           <h1 className='text-2xl'>Find Us</h1>

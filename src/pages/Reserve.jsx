@@ -76,7 +76,8 @@ function Reserve() {
                         </div>
                         <div>
                             <h1>Opening Hours</h1>
-                            <p>Mon - Sun : 8.00AM - 10.00PM</p>
+                            <p>Mon - Fri : 7.00AM - 9.00PM</p>
+                            <p>Sat - Sun : 8.00AM - 10.00PM</p>
                         </div>
                     </div>
                     <div className='flex gap-4 items-center'>
