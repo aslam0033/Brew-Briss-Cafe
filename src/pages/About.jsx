@@ -112,7 +112,7 @@ function About() {
                                 <FaRegCheckCircle />
                                 <p> A variety of brewing methods</p>
                             </div>
-                            <Link className='flex items-center mt-3 gap-1 border-2 py-2 px-3 max-w-45 text-amber-500 border-white rounded-xl justify-center'>
+                            <Link to='/menu' className='flex items-center mt-3 gap-1 border-2 py-2 px-3 max-w-45 text-amber-500 border-white rounded-xl justify-center'>
                                 Explore Menu
                                 <LuCoffee />
                             </Link>

@@ -20,8 +20,8 @@ function Home() {
               waiting for you.
             </p>
             <div className='py-10'>
-              <Link className='py-3 px-4 bg-amber-500 rounded-xl border-2'>Explore Menu</Link>
-              <Link className='py-3 px-4 bg-black text-white border-2 rounded-xl mx-2'>Book Table</Link>
+              <Link className='py-3 px-4 bg-amber-500 rounded-xl border-2' to='/menu'>Explore Menu</Link>
+              <Link className='py-3 px-4 bg-black text-white border-2 rounded-xl mx-2' to='/reserve'>Book Table</Link>
             </div>
           </div>
         </div>
