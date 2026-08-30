@@ -150,7 +150,7 @@ function Navbar() {
               onClick={closeMenu}
               className="block border-b border-amber-800 py-3 transition hover:pl-2 hover:text-amber-300"
             >
-              Reserve
+              Reservation
             </Link>
           </li>
 

@@ -37,7 +37,7 @@ function Footer() {
             to="/online-order"
             className="transition hover:text-amber-300"
           >
-            My Orders
+            Order Food
           </Link>
 
           <Link
@@ -52,6 +52,12 @@ function Footer() {
             className="transition hover:text-amber-300"
           >
             Contact Us
+          </Link>
+          <Link
+            to="/reviews"
+            className="transition hover:text-amber-300"
+          >
+            Reviews
           </Link>
         </div>
 
